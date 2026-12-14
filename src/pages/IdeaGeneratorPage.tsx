@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, BookmarkPlus, Check, Loader2, RefreshCw, Sparkles } from 'lucide-react';
-import { AIErrorBanner } from '../components/AIErrorBanner';
+import { ServiceAlertBanner } from '../components/ServiceAlertBanner';
 import { useStudio } from '../context/StudioContext';
 import { requestStartupIdeas } from '../services/aiClient';
 import type { StartupConcept } from '../types/startup';
@@ -336,7 +336,7 @@ export const IdeaGeneratorPage: React.FC = () => {
 
         {/* Results Pane */}
         <div className="space-y-4 lg:col-span-8">
-          <AIErrorBanner error={error} onRetry={() => void handleGenerate()} />
+          <ServiceAlertBanner error={error} onRetry={() => void handleGenerate()} />
 
           {loading ? (
             <div className="space-y-4">

@@ -10,7 +10,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { ActiveProjectBanner } from '../components/ActiveProjectBanner';
-import { AIErrorBanner } from '../components/AIErrorBanner';
+import { ServiceAlertBanner } from '../components/ServiceAlertBanner';
 import { useStudio } from '../context/StudioContext';
 import { requestLaunchPlan } from '../services/aiClient';
 import type { LaunchPlanData } from '../types/startup';
@@ -184,7 +184,7 @@ export const LaunchPlannerPage: React.FC = () => {
             </div>
           </section>
 
-          <AIErrorBanner error={error} onRetry={() => void handleGenerate()} />
+          <ServiceAlertBanner error={error} onRetry={() => void handleGenerate()} />
 
           {!launchPlan && !loading && (
             <div className="rounded-xl border border-dashed border-slate-300 bg-white p-10 text-center dark:border-slate-700 dark:bg-slate-900">

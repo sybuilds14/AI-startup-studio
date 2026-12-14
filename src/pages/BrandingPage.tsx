@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Check, Copy, Download, Loader2, Palette, RefreshCw, Sparkles } from 'lucide-react';
 import { ActiveProjectBanner } from '../components/ActiveProjectBanner';
-import { AIErrorBanner } from '../components/AIErrorBanner';
+import { ServiceAlertBanner } from '../components/ServiceAlertBanner';
 import { useStudio } from '../context/StudioContext';
 import { requestBranding } from '../services/aiClient';
 import type { BrandingData } from '../types/startup';
@@ -115,7 +115,7 @@ export const BrandingPage: React.FC = () => {
             </div>
           </section>
 
-          <AIErrorBanner error={error} onRetry={() => void handleGenerate()} />
+          <ServiceAlertBanner error={error} onRetry={() => void handleGenerate()} />
 
           {!branding && !loading && (
             <div className="rounded-xl border border-dashed border-slate-300 bg-white p-10 text-center dark:border-slate-700 dark:bg-slate-900">

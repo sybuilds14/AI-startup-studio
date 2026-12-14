@@ -11,7 +11,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { ActiveProjectBanner } from '../components/ActiveProjectBanner';
-import { AIErrorBanner } from '../components/AIErrorBanner';
+import { ServiceAlertBanner } from '../components/ServiceAlertBanner';
 import { useStudio } from '../context/StudioContext';
 import {
   requestBusinessCanvas,
@@ -415,7 +415,7 @@ export const BusinessCanvasPage: React.FC = () => {
             </div>
           </section>
 
-          <AIErrorBanner error={error} onRetry={() => void handleGenerateFull()} />
+          <ServiceAlertBanner error={error} onRetry={() => void handleGenerateFull()} />
 
           {!canvas && !loading ? (
             <div className="rounded-xl border border-dashed border-slate-300 bg-white p-10 text-center dark:border-slate-700 dark:bg-slate-900">

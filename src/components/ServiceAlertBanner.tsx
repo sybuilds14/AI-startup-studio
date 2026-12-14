@@ -2,12 +2,12 @@ import React from 'react';
 import { AlertCircle, KeyRound, RefreshCw, WifiOff } from 'lucide-react';
 import { AIClientError } from '../services/aiClient';
 
-interface AIErrorBannerProps {
+interface ServiceAlertBannerProps {
   error: unknown;
   onRetry?: () => void;
 }
 
-export const AIErrorBanner: React.FC<AIErrorBannerProps> = ({ error, onRetry }) => {
+export const ServiceAlertBanner: React.FC<ServiceAlertBannerProps> = ({ error, onRetry }) => {
   if (!error) return null;
 
   const isClientErr = error instanceof AIClientError;
@@ -35,7 +35,7 @@ export const AIErrorBanner: React.FC<AIErrorBannerProps> = ({ error, onRetry }) 
                 ? 'Offline Mode — AI Generation Unavailable'
                 : isMissingKey
                 ? 'Gemini API Key Configuration Required'
-                : 'AI Generation Error'}
+                : 'AI Generation Issue'}
             </p>
             <p className="text-slate-700 dark:text-slate-300">{message}</p>
             {isMissingKey && (
