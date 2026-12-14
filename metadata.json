@@ -1,0 +1,8 @@
+{
+  "name": "AI Startup Studio",
+  "description": "AI-powered SaaS workspace for transforming startup ideas into structured business plans, branding, market research, Business Model Canvas, and launch roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

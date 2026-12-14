@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/health", "destination": "/api/ai?action=health" },
+    { "source": "/api/ai/(.*)", "destination": "/api/ai?action=$1" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
